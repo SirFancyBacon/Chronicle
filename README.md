@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **The PC port has moved to [Noktus Nimbus](https://github.com/SirFancyBacon/noktus-nimbus).** Chronicle's port joined
+> it on 2026-11-29 with its history, and work, issues and releases continue there. This repository is archived and keeps
+> the PS2 matching decompilation (`ps2/`) as it was; the original project is
+> [TheMoonPeople/Chronicle](https://github.com/TheMoonPeople/Chronicle).
+
 <div align="center">
 
 <img src="https://i.imgur.com/pCMkgRM.png" alt="Chronicle" width="700">
